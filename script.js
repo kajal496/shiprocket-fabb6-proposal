@@ -1,0 +1,1 @@
+console.log('Shiprocket × Fabb6 Proposal Loaded');

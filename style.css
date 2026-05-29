@@ -1,0 +1,20 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#050505;
+  color:white;
+}
+.hero{
+  padding:120px 10%;
+  background:linear-gradient(135deg,#ff6a00,#111);
+}
+.hero h1{
+  font-size:64px;
+}
+.card{
+  margin:40px 10%;
+  padding:40px;
+  border-radius:24px;
+  background:#111;
+  border:1px solid #222;
+}
